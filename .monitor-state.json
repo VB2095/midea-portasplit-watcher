@@ -34,6 +34,8 @@
     "castorama:store:1484",
     "castorama:store:1444",
     "castorama:store:1434",
+    "castorama:store:1429",
+    "castorama:store:1461",
     "boulanger:store:F123",
     "boulanger:store:F321",
     "boulanger:store:F274",
@@ -41,5 +43,5 @@
     "manomano:offer"
   ],
   "blind": false,
-  "updatedAt": "2026-12-01T01:27:54.861Z"
+  "updatedAt": "2026-12-01T01:31:25.052Z"
 }
