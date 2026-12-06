@@ -3,10 +3,6 @@
     "castorama:delivery",
     "castorama:store:1430",
     "castorama:store:1425",
-    "castorama:store:1470",
-    "castorama:store:1424",
-    "castorama:store:1510",
-    "castorama:store:1414",
     "castorama:store:1468",
     "castorama:store:1513",
     "castorama:store:1460",
@@ -46,5 +42,5 @@
     "manomano:offer"
   ],
   "blind": false,
-  "updatedAt": "2026-12-06T03:32:41.539Z"
+  "updatedAt": "2026-12-06T06:00:52.609Z"
 }
