@@ -1,17 +1,22 @@
 {
   "knownKeys": [
     "castorama:delivery",
+    "castorama:store:1430",
     "castorama:store:1425",
     "castorama:store:1470",
     "castorama:store:1424",
+    "castorama:store:1510",
     "castorama:store:1414",
+    "castorama:store:1468",
     "castorama:store:1513",
     "castorama:store:1460",
+    "castorama:store:1454",
     "castorama:store:1483",
     "castorama:store:1459",
     "castorama:store:1415",
     "castorama:store:1471",
     "castorama:store:1476",
+    "castorama:store:1435",
     "castorama:store:1442",
     "castorama:store:1480",
     "castorama:store:1504",
@@ -22,6 +27,7 @@
     "castorama:store:1445",
     "castorama:store:1448",
     "castorama:store:1512",
+    "castorama:store:1511",
     "castorama:store:1475",
     "castorama:store:1477",
     "castorama:store:1417",
@@ -30,6 +36,7 @@
     "castorama:store:1484",
     "castorama:store:1444",
     "castorama:store:1434",
+    "castorama:store:1429",
     "castorama:store:1461",
     "boulanger:store:F123",
     "boulanger:store:F321",
@@ -39,5 +46,5 @@
     "manomano:offer"
   ],
   "blind": false,
-  "updatedAt": "2026-12-06T03:29:00.352Z"
+  "updatedAt": "2026-12-06T03:32:41.539Z"
 }
