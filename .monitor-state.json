@@ -5,6 +5,8 @@
     "castorama:store:1470",
     "castorama:store:1510",
     "castorama:store:1414",
+    "castorama:store:1437",
+    "castorama:store:1468",
     "castorama:store:1513",
     "castorama:store:1460",
     "castorama:store:1483",
@@ -12,6 +14,7 @@
     "castorama:store:1469",
     "castorama:store:1465",
     "castorama:store:1466",
+    "castorama:store:1415",
     "castorama:store:2537",
     "castorama:store:1471",
     "castorama:store:1476",
@@ -22,13 +25,16 @@
     "castorama:store:1446",
     "castorama:store:1419",
     "castorama:store:1450",
+    "castorama:store:1441",
     "castorama:store:1445",
     "castorama:store:1448",
     "castorama:store:1511",
     "castorama:store:1475",
+    "castorama:store:1477",
     "castorama:store:1417",
     "castorama:store:1447",
     "castorama:store:1474",
+    "castorama:store:1484",
     "castorama:store:1444",
     "castorama:store:1434",
     "castorama:store:1429",
@@ -41,5 +47,5 @@
     "manomano:offer"
   ],
   "blind": false,
-  "updatedAt": "2026-12-09T17:17:08.757Z"
+  "updatedAt": "2026-12-09T17:20:35.220Z"
 }
