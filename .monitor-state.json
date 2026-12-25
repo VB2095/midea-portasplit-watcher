@@ -9,6 +9,7 @@
     "castorama:store:1471",
     "castorama:store:1435",
     "castorama:store:1442",
+    "castorama:store:1480",
     "castorama:store:1504",
     "castorama:store:1419",
     "castorama:store:1450",
@@ -16,7 +17,9 @@
     "castorama:store:1445",
     "castorama:store:1511",
     "castorama:store:1475",
+    "castorama:store:1417",
     "castorama:store:1474",
+    "castorama:store:1484",
     "castorama:store:1444",
     "castorama:store:1434",
     "castorama:store:1429",
@@ -25,5 +28,5 @@
     "manomano:offer"
   ],
   "blind": false,
-  "updatedAt": "2026-12-25T14:19:39.734Z"
+  "updatedAt": "2026-12-25T14:23:15.796Z"
 }
