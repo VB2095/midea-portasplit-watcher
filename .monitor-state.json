@@ -1,8 +1,7 @@
 {
   "knownKeys": [
-    "castorama:delivery",
-    "castorama:store:1456",
     "castorama:store:1470",
+    "castorama:delivery",
     "castorama:store:1510",
     "castorama:store:1437",
     "castorama:store:1459",
@@ -28,5 +27,5 @@
     "manomano:offer"
   ],
   "blind": false,
-  "updatedAt": "2027-01-01T23:35:06.135Z"
+  "updatedAt": "2027-01-02T07:05:00.393Z"
 }
